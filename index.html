@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Landing page comercial para Canon SELPHY CP1500: imprime tus recuerdos fuera de la pantalla con calidad de laboratorio." />
+    <title>Canon SELPHY CP1500 | Recuerdos fuera de la pantalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand canon-logo" href="#inicio" aria-label="Canon">Canon</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+        <nav class="site-nav" aria-label="Navegacion principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#funcionamiento">Funcionamiento</a>
+            <a href="#caracteristicas">Caracter&iacute;sticas</a>
+            <a href="#modelos">Modelos</a>
+            <a href="#experiencias">Experiencias</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-copy">
+                <h1>Convert&iacute; tus recuerdos<br />en OBJETOS REALES</h1>
+                <p class="lead">Transform&aacute; tus fotos digitales en impresiones con calidad, color y detalle</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#beneficios">Descubrir SELPHY</a>
+                </div>
+            </div>
+            <div class="hero-media" aria-label="Canon SELPHY imprimiendo recuerdos">
+                <img src="assets/img/selphy-print-output.png" alt="Canon SELPHY CP1500 imprimiendo fotograf&iacute;as y recuerdos" />
+            </div>
+        </section>
+
+        <section class="section quality" id="beneficios">
+            <div class="quality-copy">
+                <h2>TODO LO QUE NECESIT&Aacute;S</h2>
+            </div>
+            <div class="benefits" aria-label="Beneficios principales de SELPHY CP1500">
+                <article class="benefit-card benefit-phone">
+                    <img class="benefit-line-icon" src="assets/img/icon-benefit-wifi.svg" alt="" aria-hidden="true" />
+                    <h3>Imprime con la App</h3>
+                </article>
+                <article class="benefit-card benefit-lab">
+                    <img class="benefit-line-icon" src="assets/img/icon-benefit-photo.svg" alt="" aria-hidden="true" />
+                    <h3>Calidad de laboratorio</h3>
+                </article>
+                <article class="benefit-card benefit-bag">
+                    <img class="benefit-line-icon" src="assets/img/icon-benefit-stack.svg" alt="" aria-hidden="true" />
+                    <h3>Compacta y portable</h3>
+                </article>
+                <article class="benefit-card benefit-speed">
+                    <img class="benefit-line-icon" src="assets/img/icon-benefit-palette.svg" alt="" aria-hidden="true" />
+                    <h3>Lista en 47 segundos</h3>
+                </article>
+            </div>
+        </section>
+
+        <section class="section split" id="funcionamiento">
+            <div class="function-copy">
+                <p class="kicker">Funcionamiento</p>
+                <h2><span>Eleg&iacute;s, dise&ntilde;&aacute;s e imprim&iacute;s</span><span>sin salir de casa.</span></h2>
+                <div class="process-list">
+                    <article>
+                        <span>Paso 1</span>
+                        <i class="step-icon icon-wifi" aria-hidden="true"></i>
+                        <img class="step-image" src="assets/img/selphy-connection-simple.png" alt="" aria-hidden="true" />
+                        <h3>Conectate a SELPHY Photo Layout</h3>
+                        <p>Descarga la app y vincula tu impresora en segundos.</p>
+                        <a href="https://www.canon.es/apps/selphy-photo-layout/" target="_blank" rel="noreferrer">Descargala ac&aacute;</a>
+                    </article>
+                    <article>
+                        <span>Paso 2</span>
+                        <i class="step-icon icon-edit" aria-hidden="true"></i>
+                        <img class="step-image" src="assets/img/selphy-scrapbook.png" alt="" aria-hidden="true" />
+                        <h3>Personaliza</h3>
+                        <p>Eleg&iacute; un dise&ntilde;o, agreg&aacute; texto,<br />bordes o stickers.</p>
+                    </article>
+                    <article>
+                        <span>Paso 3</span>
+                        <i class="step-icon icon-print" aria-hidden="true"></i>
+                        <img class="step-image" src="assets/img/selphy-print-output.png" alt="" aria-hidden="true" />
+                        <h3>Imprim&iacute;</h3>
+                        <p>Fotos, stickers y recuerdos con calidad de laboratorio.</p>
+                    </article>
+                </div>
+            </div>
+            <div class="function-panel">
+                <img src="assets/img/selphy-print-output.png" alt="Canon SELPHY imprimiendo una fotograf&iacute;a" />
+                <div class="floating-process-note">41 s</div>
+                <p class="hand-note">lista para regalar</p>
+            </div>
+        </section>
+
+        <section class="models" id="modelos" aria-label="Modelos por color">
+            <div class="banner-container color-model-scene" data-active-model="white">
+                <div class="text-column">
+                    <h2 class="title" id="model-title"><span>Eleg&iacute; el color que mejor</span><span>combine con tu espacio</span></h2>
+                    <p class="description" id="model-description">Limpio, luminoso y f&aacute;cil de combinar con espacios c&aacute;lidos.</p>
+                    <div class="color-selector" aria-label="Cambiar color del modelo">
+                        <button class="color-dot gray is-active" type="button" data-model="white" aria-label="Ver modelo blanco" aria-pressed="true"></button>
+                        <button class="color-dot black" type="button" data-model="black" aria-label="Ver modelo negro" aria-pressed="false"></button>
+                        <button class="color-dot pink" type="button" data-model="pink" aria-label="Ver modelo rosa" aria-pressed="false"></button>
+                    </div>
+                </div>
+                <div class="image-column">
+                    <span class="scene-wall-art" aria-hidden="true"></span>
+                    <span class="scene-plant" aria-hidden="true"></span>
+                    <img id="model-image" src="assets/img/model-scene-white-wide.png" alt="Canon SELPHY CP1500 blanca sobre mueble de madera" />
+                </div>
+            </div>
+        </section>
+
+        <section class="experiences" id="experiencias" aria-label="Experiencias con Canon SELPHY">
+            <div class="experiences-copy">
+                <h2>Experiencias SELPHY</h2>
+            </div>
+            <div class="experience-carousel" aria-label="Carrusel de imagenes de experiencias">
+                <div class="experience-track">
+                    <article class="experience-card">
+                        <img src="assets/img/experience-1.png" alt="Experiencia Canon SELPHY con fotos impresas" />
+                    </article>
+                    <article class="experience-card">
+                        <img src="assets/img/experience-2.png" alt="Canon SELPHY sostenida en una mano" />
+                    </article>
+                    <article class="experience-card">
+                        <img src="assets/img/experience-3.png" alt="Foto impresa con Canon SELPHY en escritorio" />
+                    </article>
+                    <article class="experience-card">
+                        <img src="assets/img/experience-4.png" alt="Canon SELPHY imprimiendo collage de fotos" />
+                    </article>
+                    <article class="experience-card">
+                        <img src="assets/img/experience-5.png" alt="Canon SELPHY con fotos impresas sobre mesa oscura" />
+                    </article>
+                    <article class="experience-card">
+                        <img src="assets/img/experience-6.png" alt="Canon SELPHY imprimiendo fotos de colores" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-1.png" alt="" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-2.png" alt="" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-3.png" alt="" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-4.png" alt="" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-5.png" alt="" />
+                    </article>
+                    <article class="experience-card" aria-hidden="true">
+                        <img src="assets/img/experience-6.png" alt="" />
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section product" id="caracteristicas">
+            <div class="product-copy">
+                <h2><span>Todo lo importante,</span><span>visible y f&aacute;cil de usar.</span></h2>
+            </div>
+            <div class="product-diagram feature-diagram" aria-label="Partes destacadas de la Canon SELPHY CP1500">
+                <img src="assets/img/selphy-characteristics-cropped-clean.png" alt="Impresora fotografica Canon SELPHY CP1500 blanca" />
+                <button class="feature-point point-cover is-active" type="button" data-feature="Cubierta texturada" data-detail="Superficie con textura sutil y acabado limpio." aria-label="Cubierta texturada"></button>
+                <button class="feature-point point-screen" type="button" data-feature="Pantalla LCD" data-detail="Vista clara para elegir y revisar tus fotos." aria-label="Pantalla LCD"></button>
+                <button class="feature-point point-control" type="button" data-feature="Panel de control" data-detail="Botones simples para navegar e imprimir." aria-label="Panel de control"></button>
+                <button class="feature-point point-output" type="button" data-feature="Salida de foto" data-detail="La copia sale lista para tocar, regalar o guardar." aria-label="Salida de foto"></button>
+                <button class="feature-point point-connect" type="button" data-feature="Conecta como quieras" data-detail="Wi-Fi · USB-C · SD" aria-label="Conecta como quieras"></button>
+                <article class="feature-info-card" id="feature-info-card">
+                    <strong id="feature-label">Cubierta texturada</strong>
+                    <span id="feature-detail">Superficie con textura sutil y acabado limpio.</span>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-note">
+            <p>Fotos reales, recuerdos presentes y una impresora compacta lista para transformar imagenes digitales en papel.</p>
+            <span class="footer-credit">C&aacute;tedra Bellucia-Dise&ntilde;o gr&aacute;fico 2- Comisi&oacute;n 1- Carolina Jimena Ramos</span>
+            <span>&copy; 2026 Canon SELPHY CP1500</span>
+            <div class="social-icons footer-note-socials" aria-label="Redes sociales">
+                <span class="social-icon social-x" aria-label="X" role="img"></span>
+                <span class="social-icon social-facebook" aria-label="Facebook" role="img"></span>
+                <span class="social-icon social-instagram" aria-label="Instagram" role="img"></span>
+                <span class="social-icon social-youtube" aria-label="YouTube" role="img"></span>
+            </div>
+        </div>
+        <div class="footer-columns">
+            <nav class="footer-column" aria-label="Secciones del sitio">
+                <h2>Secciones</h2>
+                <a href="#inicio">Inicio</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#funcionamiento">Funcionamiento</a>
+                <a href="#caracteristicas">Caracter&iacute;sticas</a>
+                <a href="#modelos">Modelos</a>
+                <a href="#experiencias">Experiencias</a>
+            </nav>
+            <div class="footer-column product-name" aria-label="Producto">
+                <h2>Producto</h2>
+                <p>Canon SELPHY CP1500</p>
+            </div>
+        </div>
+        <p class="footer-script" aria-hidden="true">Archivo Selphy</p>
+    </footer>
+
+    <button class="accessibility-button" type="button" aria-label="Opciones de accesibilidad">
+        <span aria-hidden="true"></span>
+    </button>
+
+    <script src="js/scripts.js" defer></script>
+</body>
+</html>
